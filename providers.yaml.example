@@ -1,0 +1,8 @@
+providers:
+  - name: Solami
+    endpoint: https://grpc.solami.fast
+    token: xxx
+    
+  - name: Helius
+    endpoint: https://helius-grpc-endpoint.com
+    token: xxx
